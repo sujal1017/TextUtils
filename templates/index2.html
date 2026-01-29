@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Utils</title>
+</head>
+<body>
+    <h1>Welcome to the text analyzer. Enter your code below </h1>
+    <form action='/analyzer' method ='get'>
+        <textarea name="text" style = 'margin:0px;width: 721px; height: 90px;'></textarea><br>
+        <input type="checkbox" name="removepunc">Remove Punctuations<br> 
+        <input type="checkbox" name="capitalize">Capitalize text<br>
+        <input type="checkbox" name="newlineremover">New line remover<br> 
+        <input type="checkbox" name="extraspaceremover">Extra space remover<br> 
+
+ 
+        <button type="submit">Analyze text</button>
+    </form>
+
+    <h2>{{Name}} is from {{Place}} !</h2>
+</body>
+</html>
